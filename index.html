@@ -9,6 +9,7 @@
 <meta property="og:description" content="الحضور، فلوس الطلاب، درجات الامتحانات، وتقرير كل طالب لولي أمره. منصة واحدة، من AR Sysworks.">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="motion.css">
 </head>
 <body>
 
@@ -54,14 +55,14 @@
       <p class="hero-note">شغّالة دلوقتي على مركز حقيقي: <b>8 كورسات</b> و<b>44 حصة</b> و<b>11 طالب</b> مسجلين.</p>
     </div>
 
-    <div class="hero-shot">
+    <div class="hero-shot" data-parallax="0.05"><div class="hero-3d">
       <div class="frame">
         <div class="bar">
           <span></span><span></span><span></span>
           <div class="u">devzone-academy.vercel.app/teacher</div>
         </div>
         <img src="teacher-overview.png" alt="لوحة المدرّس على DevZone: كورسات، طلاب، حضور اليوم، وإيراد الشهر" width="1356" height="847">
-      </div>
+      </div></div>
       <div class="badge"><b>8</b> كورسات شغّالة على المنصة</div>
     </div>
   </div>
@@ -224,8 +225,8 @@
 <!-- ================= STATS ================= -->
 <div class="stats">
   <div class="wrap stats-grid">
-    <div class="stat"><b>8</b><span>كورسات شغّالة على المنصة</span></div>
-    <div class="stat"><b>44</b><span>حصة مسجلة جاهزة</span></div>
+    <div class="stat"><b data-count="8">0</b><span>كورسات شغّالة على المنصة</span></div>
+    <div class="stat"><b data-count="44">0</b><span>حصة مسجلة جاهزة</span></div>
     <div class="stat"><b>0<em>ثانية</em></b><span>وقت تصحيح امتحان الطالب</span></div>
     <div class="stat"><b>24/7</b><span>الطالب بيدخل وقت ما يحب</span></div>
   </div>
@@ -293,7 +294,7 @@
       <div class="plan">
         <h3>نسخة تجريبية</h3>
         <div class="price"><b>0</b><span>ج.م</span></div>
-        <div class="year">سارية 7 أيام</div>
+        <div class="year">سارية 7 أيام — المميزات الأساسية</div>
       </div>
     </div>
   </div>
@@ -324,5 +325,6 @@
   </div>
 </footer>
 
+<script src="motion.js" defer></script>
 </body>
 </html>
