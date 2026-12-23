@@ -1,0 +1,18 @@
+/* ============ motion layer ============ */
+:root{--ease:cubic-bezier(.2,.75,.2,1)}
+.reveal-init{opacity:0;transform:translate3d(0,42px,0) scale(.985);will-change:opacity,transform}
+.reveal-init.rv-left{transform:translate3d(-52px,0,0) scale(.99)}
+.reveal-init.rv-right{transform:translate3d(52px,0,0) scale(.99)}
+.reveal-init.rv-zoom{transform:scale(.94)}
+.reveal-init.rv-tilt{transform:perspective(900px) rotateX(9deg) translate3d(0,42px,0)}
+.reveal-in{opacity:1;transform:none !important;transition:opacity .78s var(--ease),transform .78s var(--ease)}
+.parallax{will-change:transform}
+.hero-3d{transform-style:preserve-3d;transition:transform .35s var(--ease)}
+.hero-3d .layer{transform:translateZ(0)}
+.pop-in{animation:popIn .6s var(--ease) both}
+@keyframes popIn{from{opacity:0;transform:scale(.9) translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){
+  .reveal-init{opacity:1 !important;transform:none !important}
+  .parallax,.hero-3d{transform:none !important}
+  .pop-in{animation:none}
+}
